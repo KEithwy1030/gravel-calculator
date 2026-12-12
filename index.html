@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gravel Calculator — How Many Tons, Yards &amp; Bags You Need</title>
+<meta name="description" content="Free gravel calculator: enter area and depth to get tons, cubic yards and bags for a driveway, path or patio. Imperial and metric, with compaction allowance.">
+<link rel="canonical" href="https://__DOMAIN__/">
+<meta property="og:title" content="Gravel Calculator — How Many Tons, Yards &amp; Bags You Need">
+<meta property="og:description" content="Enter area and depth, get tons, cubic yards and bags. Free, no sign-up.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://__DOMAIN__/">
+<meta property="og:image" content="https://__DOMAIN__/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/favicon-180.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Gravel Calculator","url":"https://__DOMAIN__/","applicationCategory":"UtilityApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Calculate how many tons, cubic yards and bags of gravel you need for a driveway, path or patio."}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PLACEHOLDER"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-PLACEHOLDER');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--sand:#f3e9d7;--paper:#fbf6ea;--ink:#38271a;--muted:#7a6350;--terra:#bc5a28;--olive:#67784a;--tan:#d9b380;--brown:#8a5a33;--line:#e2d3b8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sand);color:var(--ink);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55}
+h1,h2,h3,.wordmark{font-family:"Zilla Slab",Georgia,serif}
+a{color:var(--terra)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{padding:22px 0 0}
+.brand{display:flex;align-items:center;gap:12px}
+.wordmark{font-size:26px;font-weight:700;letter-spacing:-.5px}
+.wordmark span{color:var(--terra)}
+.hero{padding:34px 0 120px}
+.hero h1{font-size:clamp(34px,5vw,54px);line-height:1.08;margin:0 0 14px;max-width:760px}
+.hero p{font-size:18px;color:#5d4836;max-width:640px;margin:0}
+.strata{height:64px;margin-top:-64px}
+.strata div{height:16px}
+.s1{background:var(--tan)}.s2{background:var(--terra)}.s3{background:var(--brown)}.s4{background:var(--olive)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:0 14px 34px rgba(56,39,26,.14);padding:26px;margin-top:34px}
+.toggle{display:inline-flex;border:1.5px solid var(--ink);border-radius:999px;overflow:hidden;margin-bottom:20px}
+.toggle button{border:0;background:transparent;padding:8px 20px;font:inherit;font-weight:600;cursor:pointer;color:var(--ink)}
+.toggle button.on{background:var(--ink);color:var(--sand)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+@media(max-width:820px){.grid{grid-template-columns:1fr}}
+label{display:block;font-weight:600;font-size:14px;margin:14px 0 6px}
+label:first-child{margin-top:0}
+input,select{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:9px;font:inherit;background:#fff;color:var(--ink)}
+input:focus,select:focus{outline:2px solid var(--terra);border-color:var(--terra)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hint{font-size:13px;color:var(--muted);margin-top:5px}
+.result{background:var(--ink);color:var(--sand);border-radius:12px;padding:22px}
+.result .big{font-family:"Zilla Slab",serif;font-size:44px;font-weight:700;line-height:1.05}
+.result .big small{font-size:20px;color:var(--tan)}
+.result dl{display:grid;grid-template-columns:1fr auto;gap:7px 16px;margin:18px 0 0;font-size:15px}
+.result dt{color:#cbb694}.result dd{margin:0;font-weight:700;text-align:right}
+.stack{margin-top:18px;border-radius:8px;overflow:hidden}
+.stack div{height:13px}
+.copybtn{margin-top:18px;background:var(--terra);color:#fff;border:0;border-radius:9px;padding:11px 20px;font:inherit;font-weight:700;cursor:pointer}
+.copybtn:hover{background:#a34d20}
+section{padding:44px 0 6px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+@media(max-width:820px){.cols{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+th,td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line);font-size:15px}
+th{background:#efe2c8;font-family:"Zilla Slab",serif}
+tr:last-child td{border-bottom:0}
+.note{background:#efe2c8;border-left:4px solid var(--terra);padding:14px 18px;border-radius:0 10px 10px 0;font-size:15px}
+footer{margin-top:56px;border-top:1px solid var(--line);padding:26px 0 40px;font-size:14px;color:var(--muted)}
+footer .tools{font-size:15px;color:var(--ink);margin-bottom:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand">
+    <svg width="44" height="40" viewBox="0 0 88 80" aria-hidden="true"><rect x="8" y="52" width="72" height="22" rx="10" fill="#bc5a28"/><rect x="19" y="30" width="50" height="22" rx="10" fill="#67784a"/><rect x="30" y="8" width="28" height="22" rx="10" fill="#d9b380"/></svg>
+    <div class="wordmark">GRAVEL<span>CALC</span></div>
+  </div>
+</header>
+<div class="hero">
+  <h1>How much gravel do you actually need?</h1>
+  <p>Enter the size of your driveway, path or patio and how deep the gravel goes. You get tons, cubic yards and bags — the numbers the supplier will ask for.</p>
+</div>
+</div>
+<div class="strata" aria-hidden="true"><div class="s1"></div><div class="s2"></div><div class="s3"></div><div class="s4"></div></div>
+<div class="wrap">
+<div class="card">
+  <div class="toggle" role="group" aria-label="Units">
+    <button id="btnImp" class="on" type="button">Feet &amp; inches</button>
+    <button id="btnMet" type="button">Meters &amp; cm</button>
+  </div>
+  <div class="grid">
+    <div>
+      <label for="shape">Shape of the area</label>
+      <select id="shape">
+        <option value="rect">Rectangle (length × width)</option>
+        <option value="circle">Circle (diameter)</option>
+        <option value="area">I know the area</option>
+      </select>
+      <div id="rectFields" class="row">
+        <div><label for="len" id="lenLabel">Length (ft)</label><input id="len" type="number" min="0" step="any" value="20"></div>
+        <div><label for="wid" id="widLabel">Width (ft)</label><input id="wid" type="number" min="0" step="any" value="10"></div>
+      </div>
+      <div id="circleFields" hidden>
+        <label for="dia" id="diaLabel">Diameter (ft)</label><input id="dia" type="number" min="0" step="any" value="12">
+      </div>
+      <div id="areaFields" hidden>
+        <label for="area" id="areaLabel">Area (sq ft)</label><input id="area" type="number" min="0" step="any" value="200">
+      </div>
+      <label for="depth" id="depthLabel">Gravel depth (inches)</label>
+      <input id="depth" type="number" min="0" step="any" value="4">
+      <div class="hint" id="depthHint">Driveways usually run 4–6 in total. Paths 2–3 in.</div>
+      <label for="type">Gravel type</label>
+      <select id="type">
+        <option value="crushed">Crushed stone (driveway base, 3/4 in)</option>
+        <option value="pea">Pea gravel (paths, play areas)</option>
+        <option value="river">River rock (drainage, landscaping)</option>
+        <option value="dg">Decomposed granite (paths, patios)</option>
+        <option value="lime">Crushed limestone</option>
+      </select>
+      <label for="extra">Extra for compaction &amp; waste (%)</label>
+      <input id="extra" type="number" min="0" max="50" step="1" value="10">
+      <div class="hint">Gravel settles after spreading. 10% extra is a common allowance; 15% if the ground is uneven.</div>
+    </div>
+    <div class="result" aria-live="polite">
+      <div class="big" id="bigOut">—</div>
+      <dl id="detailOut"></dl>
+      <div class="stack" aria-hidden="true"><div class="s1"></div><div class="s2"></div><div class="s3"></div><div class="s4"></div></div>
+      <button class="copybtn" id="copyBtn" type="button">Copy result</button>
+      <div class="hint" id="copyMsg" style="color:#cbb694"></div>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="cols">
+    <div>
+      <h2>How deep should gravel be?</h2>
+      <table>
+        <tr><th>Use</th><th>Common depth</th></tr>
+        <tr><td>Garden path / walkway</td><td>2–3 in (5–8 cm)</td></tr>
+        <tr><td>Patio base</td><td>3–4 in (8–10 cm)</td></tr>
+        <tr><td>Driveway (new, on soil)</td><td>4–6 in (10–15 cm), often in two layers</td></tr>
+        <tr><td>Driveway top-up</td><td>2–3 in (5–8 cm)</td></tr>
+        <tr><td>Drainage trench / French drain</td><td>Fill the trench; rock around the pipe</td></tr>
+        <tr><td>Under a shed base</td><td>3–4 in (8–10 cm), compacted</td></tr>
+      </table>
+      <p class="hint">General guidance only. Soft or clay soil usually needs a thicker base and landscape fabric underneath.</p>
+    </div>
+    <div>
+      <h2>How the math works</h2>
+      <p>Volume is area × depth. Weight comes from the density of the gravel type you pick. This calculator uses these typical densities:</p>
+      <table>
+        <tr><th>Gravel type</th><th>Typical density</th></tr>
+        <tr><td>Crushed stone</td><td>≈1.35 short tons / cu yd</td></tr>
+        <tr><td>Pea gravel</td><td>≈1.40 short tons / cu yd</td></tr>
+        <tr><td>River rock</td><td>≈1.30 short tons / cu yd</td></tr>
+        <tr><td>Decomposed granite</td><td>≈1.20 short tons / cu yd</td></tr>
+        <tr><td>Crushed limestone</td><td>≈1.35 short tons / cu yd</td></tr>
+      </table>
+      <p class="note">Density varies with stone size, moisture and how much it is compacted — real loads commonly land within about ±10% of these figures. If your supplier quotes a different weight per yard, their number wins. Bag counts assume common 0.5 cu ft bags (about 50 lb); check the bag before you buy.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Common questions</h2>
+  <h3>How many tons of gravel do I need for a driveway?</h3>
+  <p>A single-car driveway about 10 × 20 ft at 4 inches deep needs roughly 2.5 cubic yards, around 3.4 tons of crushed stone before extra. Measure your own driveway and run it through the calculator above — length, width and depth change the answer fast.</p>
+  <h3>Should I order by the ton or by the cubic yard?</h3>
+  <p>Suppliers sell both ways. Tons are what the truck scale measures; cubic yards are what fills the hole. Order whichever your supplier uses — this page gives you both, plus bags for small jobs.</p>
+  <h3>How much area does one ton of gravel cover?</h3>
+  <p>At 2 inches deep, one ton of crushed stone covers roughly 100 sq ft. At 4 inches, about 50 sq ft. Deeper gravel eats tonnage quickly, which is why the depth number matters most.</p>
+  <h3>Do I need landscape fabric under gravel?</h3>
+  <p>On soil, fabric keeps gravel from sinking into the ground and slows weeds. It does not replace depth: a thin layer over soft soil still ruts.</p>
+</section>
+
+<footer>
+  <p class="tools"><strong>More free tools from the same maker:</strong>
+    <a href="https://concrete-calculator-eta.vercel.app/?utm_source=gravel-calculator&amp;utm_medium=footer">Concrete calculator</a> — bags or truck, how much concrete to order;
+    <a href="https://etsy-fee-calculator-two.vercel.app/?utm_source=gravel-calculator&amp;utm_medium=footer">Etsy fee calculator</a> — what you actually keep after Etsy fees.</p>
+  <p><a href="/privacy.html">Privacy</a> · Contact: <a href="mailto:hugo@kaimomedia.com">hugo@kaimomedia.com</a></p>
+  <p>Estimates only. Confirm quantities and prices with your supplier before ordering.</p>
+</footer>
+</div>
+
+<script>
+(function(){
+  var DENSITY={crushed:1.35,pea:1.40,river:1.30,dg:1.20,lime:1.35}; // short tons per cu yd, typical
+  var metric=false, lastText='';
+  var $=function(id){return document.getElementById(id)};
+  function fmt(n,d){return n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})}
+  function calc(){
+    var shape=$('shape').value;
+    $('rectFields').hidden=shape!=='rect';
+    $('circleFields').hidden=shape!=='circle';
+    $('areaFields').hidden=shape!=='area';
+    var areaSqFt;
+    if(shape==='rect'){var L=parseFloat($('len').value)||0,W=parseFloat($('wid').value)||0;areaSqFt=metric?L*W*10.7639:L*W;}
+    else if(shape==='circle'){var D=parseFloat($('dia').value)||0;var r=D/2;areaSqFt=metric?Math.PI*r*r*10.7639:Math.PI*r*r;}
+    else{var A=parseFloat($('area').value)||0;areaSqFt=metric?A*10.7639:A;}
+    var depthIn=metric?(parseFloat($('depth').value)||0)/2.54:(parseFloat($('depth').value)||0);
+    var extra=1+(parseFloat($('extra').value)||0)/100;
+    var cuYd=areaSqFt*(depthIn/12)/27*extra;
+    var tons=cuYd*DENSITY[$('type').value];
+    var cuM=cuYd*0.764555, tonnes=tons*0.907185;
+    var bags=Math.ceil(cuYd*27/0.5);
+    var areaOut=metric?fmt(areaSqFt/10.7639,1)+' m²':fmt(areaSqFt,0)+' sq ft';
+    if(metric){
+      $('bigOut').innerHTML=fmt(tonnes,2)+' <small>tonnes</small>';
+      $('detailOut').innerHTML=
+        '<dt>Volume</dt><dd>'+fmt(cuM,2)+' m³</dd>'+
+        '<dt>Area</dt><dd>'+areaOut+'</dd>'+
+        '<dt>0.5 cu ft bags (if bagging it)</dt><dd>'+bags.toLocaleString('en-US')+' bags</dd>'+
+        '<dt>In imperial</dt><dd>'+fmt(tons,2)+' tons · '+fmt(cuYd,2)+' cu yd</dd>';
+      lastText='Gravel needed: '+fmt(tonnes,2)+' tonnes ('+fmt(cuM,2)+' m³), area '+areaOut+', depth '+$('depth').value+' cm, incl. '+$('extra').value+'% extra. Bags (0.5 cu ft): '+bags+'.';
+    }else{
+      $('bigOut').innerHTML=fmt(tons,2)+' <small>tons</small>';
+      $('detailOut').innerHTML=
+        '<dt>Volume</dt><dd>'+fmt(cuYd,2)+' cubic yards</dd>'+
+        '<dt>Area</dt><dd>'+areaOut+'</dd>'+
+        '<dt>0.5 cu ft bags (if bagging it)</dt><dd>'+bags.toLocaleString('en-US')+' bags</dd>'+
+        '<dt>In metric</dt><dd>'+fmt(tonnes,2)+' tonnes · '+fmt(cuM,2)+' m³</dd>';
+      lastText='Gravel needed: '+fmt(tons,2)+' tons ('+fmt(cuYd,2)+' cubic yards), area '+areaOut+', depth '+$('depth').value+' in, incl. '+$('extra').value+'% extra. Bags (0.5 cu ft): '+bags+'.';
+    }
+  }
+  function setUnits(m){
+    metric=m;
+    $('btnImp').classList.toggle('on',!m);$('btnMet').classList.toggle('on',m);
+    $('lenLabel').textContent=m?'Length (m)':'Length (ft)';
+    $('widLabel').textContent=m?'Width (m)':'Width (ft)';
+    $('diaLabel').textContent=m?'Diameter (m)':'Diameter (ft)';
+    $('areaLabel').textContent=m?'Area (m²)':'Area (sq ft)';
+    $('depthLabel').textContent=m?'Gravel depth (cm)':'Gravel depth (inches)';
+    $('depthHint').textContent=m?'Driveways usually run 10–15 cm total. Paths 5–8 cm.':'Driveways usually run 4–6 in total. Paths 2–3 in.';
+    if(m){$('len').value=6;$('wid').value=3;$('dia').value=3.5;$('area').value=18;$('depth').value=10;}
+    else{$('len').value=20;$('wid').value=10;$('dia').value=12;$('area').value=200;$('depth').value=4;}
+    calc();
+  }
+  ['shape','len','wid','dia','area','depth','type','extra'].forEach(function(id){
+    $(id).addEventListener('input',function(){calc();
+      try{if(typeof gtag==='function')gtag('event','calculate');}catch(e){}
+    });
+  });
+  $('btnImp').addEventListener('click',function(){setUnits(false)});
+  $('btnMet').addEventListener('click',function(){setUnits(true)});
+  $('copyBtn').addEventListener('click',function(){
+    function done(){$('copyMsg').textContent='Copied.';setTimeout(function(){$('copyMsg').textContent=''},2500);}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(lastText).then(done).catch(function(){$('copyMsg').textContent=lastText;});}
+    else{$('copyMsg').textContent=lastText;}
+  });
+  document.addEventListener('click',function(e){
+    var a=e.target.closest?e.target.closest('a'):null;
+    if(a&&a.hostname&&a.hostname!==location.hostname){
+      try{if(typeof gtag==='function')gtag('event','outbound_click',{link_url:a.href});}catch(err){}
+    }
+  });
+  calc();
+})();
+</script>
+</body>
+</html>
