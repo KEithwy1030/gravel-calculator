@@ -4,7 +4,7 @@
 
 ## Tools
 
-- [Gravel Calculator](https://__DOMAIN__/): Calculate tons, cubic yards, cubic meters and 0.5 cu ft bags by gravel type (crushed stone, pea gravel, river rock, decomposed granite, crushed limestone).
+- [Gravel Calculator](https://gravel-calculator-ebon.vercel.app/): Calculate tons, cubic yards, cubic meters and 0.5 cu ft bags by gravel type (crushed stone, pea gravel, river rock, decomposed granite, crushed limestone).
 
 ## Notes
 
