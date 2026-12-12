@@ -1,0 +1,12 @@
+# Gravel Calculator
+
+> Free gravel calculator: enter area and depth to get tons, cubic yards and bags of gravel for a driveway, path or patio. Imperial and metric units, with a compaction and waste allowance.
+
+## Tools
+
+- [Gravel Calculator](https://__DOMAIN__/): Calculate tons, cubic yards, cubic meters and 0.5 cu ft bags by gravel type (crushed stone, pea gravel, river rock, decomposed granite, crushed limestone).
+
+## Notes
+
+- Densities used are typical values (crushed stone about 1.35 short tons per cubic yard); real loads vary with moisture and compaction, and supplier figures take precedence.
+- Common depths: paths 2-3 inches, patios 3-4 inches, new driveways 4-6 inches.
