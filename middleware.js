@@ -29,5 +29,5 @@ export default function middleware(request, event) {
 }
 
 export const config = {
-  matcher: ['/', '/index.html', '/driveway-gravel-calculator.html', '/gravel-tonnage-chart.html', '/llms.txt', '/robots.txt', '/sitemap.xml'],
+  matcher: ['/', '/index.html', '/driveway-gravel-calculator.html', '/gravel-tonnage-chart.html', '/gravel-calculator-cubic-yards.html', '/how-many-tons-of-gravel-do-i-need.html', '/llms.txt', '/robots.txt', '/sitemap.xml'],
 };

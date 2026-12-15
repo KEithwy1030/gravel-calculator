@@ -8,6 +8,8 @@
 
 - [Driveway Gravel Calculator](https://gravel-calculator-ebon.vercel.app/driveway-gravel-calculator.html): Tons of crushed stone for common driveway sizes at 2, 4 and 6 inches deep.
 - [Gravel Tonnage Chart](https://gravel-calculator-ebon.vercel.app/gravel-tonnage-chart.html): Tons by area (50-1,000 sq ft) and depth (2-6 inches), with and without a 10% allowance.
+- [Gravel Calculator in Cubic Yards](https://gravel-calculator-ebon.vercel.app/gravel-calculator-cubic-yards.html): Cubic yards by area (50-1,000 sq ft) and depth (2-6 inches); 1 cubic yard of crushed stone is about 1.35 short tons and covers 81 sq ft at 4 inches.
+- [How Many Tons of Gravel Do I Need?](https://gravel-calculator-ebon.vercel.app/how-many-tons-of-gravel-do-i-need.html): Tons for common projects (path, patio, shed base, driveway); shortcut tons = sq ft x depth in inches / 240 for crushed stone, plus 10%.
 
 ## Notes
 
