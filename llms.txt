@@ -6,6 +6,9 @@
 
 - [Gravel Calculator](https://gravel-calculator-ebon.vercel.app/): Calculate tons, cubic yards, cubic meters and 0.5 cu ft bags by gravel type (crushed stone, pea gravel, river rock, decomposed granite, crushed limestone).
 
+- [Driveway Gravel Calculator](https://gravel-calculator-ebon.vercel.app/driveway-gravel-calculator.html): Tons of crushed stone for common driveway sizes at 2, 4 and 6 inches deep.
+- [Gravel Tonnage Chart](https://gravel-calculator-ebon.vercel.app/gravel-tonnage-chart.html): Tons by area (50-1,000 sq ft) and depth (2-6 inches), with and without a 10% allowance.
+
 ## Notes
 
 - Densities used are typical values (crushed stone about 1.35 short tons per cubic yard); real loads vary with moisture and compaction, and supplier figures take precedence.
