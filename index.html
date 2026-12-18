@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://gravel-calculator-six.vercel.app/">
 <meta property="og:image" content="https://gravel-calculator-six.vercel.app/assets/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" as="image" href="/assets/gravel-quarry.webp" type="image/webp" fetchpriority="high">
+<link rel="preload" as="image" href="/assets/gravel-stones.webp" type="image/webp" fetchpriority="high">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/assets/favicon-180.png">
@@ -30,7 +30,7 @@ gtag('config', 'G-20QP3JBXR3');
 <style>
 *{box-sizing:border-box;margin:0}
 :root{--bg:#e9e7e1;--ink:#1d1a16;--mut:#6d675e;--org:#e4570b;--panel:#211d19;--line:#c9c4ba;--paper:#fbfaf7}
-body{background:var(--bg);background-image:radial-gradient(#d8d3c8 1px,transparent 1px);background-size:22px 22px;color:var(--ink);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;padding:0 20px 96px;line-height:1.55}
+body{background:var(--bg);background-image:url(/assets/gravel-texture.webp);background-size:640px 640px;color:var(--ink);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;padding:0 20px 96px;line-height:1.55}
 .wrap{max-width:1120px;margin:0 auto}
 header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 0;border-bottom:3px solid var(--ink)}
 .logo{font-weight:900;letter-spacing:.04em;font-size:20px}.logo b{color:var(--org)}
@@ -39,9 +39,21 @@ header{display:flex;justify-content:space-between;align-items:center;gap:12px;pa
 .units button{border:0;background:none;padding:8px 14px;font:inherit;font-weight:800;font-size:14px;cursor:pointer;color:var(--ink)}
 .units button.on{background:var(--ink);color:#fff}
 .hero{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(330px,.88fr);gap:30px;align-items:center}
-.hero-media{position:relative;margin:22px 0 4px}
-.hero-media img{display:block;width:100%;height:228px;object-fit:cover;object-position:center 56%;border:3px solid var(--ink);box-shadow:8px 8px 0 var(--org);background:#d8d3c8}
-.hero-media figcaption{position:absolute;left:12px;bottom:12px;background:#fff;border:2px solid var(--ink);padding:5px 10px;font-size:12.5px;font-weight:800;line-height:1.3}
+.profile{margin:22px 0 4px;background:#fff;border:3px solid var(--ink);box-shadow:8px 8px 0 var(--org);padding:14px 16px 12px}
+.profile-head{display:flex;justify-content:space-between;gap:10px;font-size:10.5px;font-weight:900;letter-spacing:.09em;white-space:nowrap;margin-bottom:10px}
+.profile-head b{color:var(--org);letter-spacing:.02em;text-transform:uppercase}
+.layer{position:relative;display:flex;align-items:center;justify-content:space-between;padding:0 12px;border:2px solid var(--ink);font-weight:800;font-size:13.5px}
+.layer+.layer{border-top:0}
+.layer-top{height:66px;color:#fff;background:linear-gradient(90deg,rgba(29,26,22,.72),rgba(29,26,22,.18) 62%,rgba(29,26,22,.05)),url(/assets/gravel-stones.webp) center 62%/cover}
+.layer-top b{background:var(--org);padding:3px 10px;font-size:19px}
+.layer-base{height:42px;background:repeating-linear-gradient(45deg,#d9c39a 0 10px,#cbb083 10px 20px)}
+.layer-fabric{height:22px;background:#f4f1ea;border-top:3px dashed #6d675e;font-size:12px;color:var(--mut)}
+.layer-soil{height:50px;color:#d8cfc0;background:repeating-linear-gradient(-45deg,#453e35 0 12px,#3a342d 12px 24px)}
+.profile figcaption{font-size:12.5px;color:var(--mut);font-weight:700;margin-top:9px}
+.result-photo{position:relative;margin:-24px -24px 18px;height:96px;overflow:hidden}
+.result-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.result-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 34%,var(--panel) 98%)}
+.result-photo span{position:absolute;z-index:1;left:24px;bottom:10px;font-size:12px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:#f4f1ea}
 h1{font-size:clamp(30px,4.4vw,48px);font-weight:900;letter-spacing:-.02em;line-height:1.05;margin:24px 0 8px;max-width:720px}
 .sub{color:#4c463e;font-size:17px;max-width:640px}
 .steps{display:flex;gap:8px;margin:18px 0 16px;flex-wrap:wrap}
@@ -93,10 +105,10 @@ a{color:#b03f04;font-weight:700}
  .form,.result{padding:18px}
  h1{font-size:26px;margin-top:14px}
  .hero{grid-template-columns:1fr;gap:0}
- .hero-media{margin:2px 0 12px}
- .hero-media img{height:112px;box-shadow:5px 5px 0 var(--org)}
- .hero-media figcaption{left:8px;bottom:8px;font-size:11.5px;padding:4px 8px}
- .cap-more{display:none}
+ .profile{margin:2px 0 14px;box-shadow:5px 5px 0 var(--org);padding:11px 12px 10px}
+ .layer-top{height:52px}.layer-base{height:34px}.layer-soil{height:38px}
+ .result-photo{margin:-18px -18px 16px;height:78px}
+ .result-photo span{left:18px}
  .sub{font-size:14px}
  .steps{margin:12px 0}
  .steps span{padding:5px 9px;font-size:12px}
@@ -127,9 +139,13 @@ a{color:#b03f04;font-weight:700}
   <p class="sub">Measure the area, pick a depth. You get tons and cubic yards — the two numbers every supplier asks for, plus bags if you are hauling it yourself.</p>
   <div class="steps" aria-hidden="true"><span class="on">1 · Measure</span><span>2 · Pick depth</span><span>3 · Order</span></div>
  </div>
- <figure class="hero-media">
-  <img src="/assets/gravel-quarry.webp" width="1200" height="571" alt="Yellow wheel loader scooping crushed gravel beside stockpiles at a terraced stone quarry" loading="eager" fetchpriority="high" decoding="async">
-  <figcaption>Crushed stone starts here<span class="cap-more"> — suppliers sell it by the ton or cubic yard</span>.</figcaption>
+ <figure class="profile" role="img" aria-label="Driveway cross-section: a 4 inch gravel layer over compacted base, landscape fabric and soil">
+  <div class="profile-head"><span>DRIVEWAY CROSS-SECTION</span><b>Depth is the order</b></div>
+  <div class="layer layer-top"><span>Gravel — the layer you order</span><b>4&Prime;</b></div>
+  <div class="layer layer-base"><span>Compacted base</span></div>
+  <div class="layer layer-fabric"><span>Landscape fabric</span></div>
+  <div class="layer layer-soil"><span>Soil</span></div>
+  <figcaption>One extra inch over a 200 sq ft driveway is roughly a ton. Measure the depth first.</figcaption>
  </figure>
 </div>
 
@@ -187,6 +203,7 @@ a{color:#b03f04;font-weight:700}
  </div>
 
  <div class="result" aria-live="polite">
+  <div class="result-photo"><img src="/assets/gravel-loader.webp" width="640" height="310" alt="Wheel loader scooping crushed gravel at a quarry" loading="lazy" decoding="async"><span>Bulk, by the ton — delivered loose</span></div>
   <div class="tag">ORDER THIS</div>
   <div class="big" id="bigOut">3.67 <small>tons</small></div>
   <p class="ex" id="exLine">Example: a 20 × 10 ft driveway at 4″ deep. Change any number and this updates.</p>
