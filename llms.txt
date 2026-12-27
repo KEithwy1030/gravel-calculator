@@ -11,6 +11,10 @@
 - [Gravel Calculator in Cubic Yards](https://gravel-calculator-six.vercel.app/gravel-calculator-cubic-yards.html): Cubic yards by area (50-1,000 sq ft) and depth (2-6 inches); 1 cubic yard of crushed stone is about 1.35 short tons and covers 81 sq ft at 4 inches.
 - [How Many Tons of Gravel Do I Need?](https://gravel-calculator-six.vercel.app/how-many-tons-of-gravel-do-i-need.html): Tons for common projects (path, patio, shed base, driveway); shortcut tons = sq ft x depth in inches / 240 for crushed stone, plus 10%.
 
+- [Gravel Coverage Calculator](https://gravel-calculator-six.vercel.app/gravel-coverage-calculator.html): How much area a ton of gravel covers at a given depth (1 ton at 4 inches covers about 58 sq ft at 1.4 tons per cubic yard).
+- [French Drain Gravel Calculator](https://gravel-calculator-six.vercel.app/french-drain-gravel-calculator.html): Tons and cubic yards of drainage stone for a trench, pipe displacement subtracted (50 ft x 12 in x 18 in with 4 in pipe is about 2.62 cubic yards / 3.66 tons).
+- [Pea Gravel Calculator](https://gravel-calculator-six.vercel.app/pea-gravel-calculator.html): Tons, cubic yards and bags of pea gravel for a patio or path (10 x 10 ft at 2 inches is about 0.62 cubic yards / 0.83 tons at 1.35 tons per cubic yard).
+
 ## Notes
 
 - Densities used are typical values (crushed stone about 1.35 short tons per cubic yard); real loads vary with moisture and compaction, and supplier figures take precedence.
