@@ -15,6 +15,8 @@
 - [French Drain Gravel Calculator](https://gravel-calculator-six.vercel.app/french-drain-gravel-calculator.html): Tons and cubic yards of drainage stone for a trench, pipe displacement subtracted (50 ft x 12 in x 18 in with 4 in pipe is about 2.62 cubic yards / 3.66 tons).
 - [Pea Gravel Calculator](https://gravel-calculator-six.vercel.app/pea-gravel-calculator.html): Tons, cubic yards and bags of pea gravel for a patio or path (10 x 10 ft at 2 inches is about 0.62 cubic yards / 0.83 tons at 1.35 tons per cubic yard).
 
+- [Shed Base Gravel Calculator](https://gravel-calculator-six.vercel.app/shed-base-gravel-calculator.html): Tons and cubic yards of crushed stone for a shed base pad with margin each side (10 x 12 ft shed, 1 ft margin, 4 inches deep is about 2.07 cubic yards / 2.90 tons at 1.4 tons per cubic yard).
+
 ## Notes
 
 - Densities used are typical values (crushed stone about 1.35 short tons per cubic yard); real loads vary with moisture and compaction, and supplier figures take precedence.
