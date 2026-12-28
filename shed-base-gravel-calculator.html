@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shed Base Gravel Calculator — Tons &amp; Cubic Yards</title>
+<meta name="description" content="How much gravel for a shed base? A 10 x 12 ft shed on a pad 1 ft wider each side, 4 inches deep, takes about 2.07 cubic yards, roughly 2.90 tons of crushed stone. Free shed base gravel calculator.">
+<link rel="canonical" href="https://gravel-calculator-six.vercel.app/shed-base-gravel-calculator.html">
+<meta property="og:title" content="Shed Base Gravel Calculator — Tons &amp; Cubic Yards">
+<meta property="og:description" content="A 10 x 12 ft shed needs about 2.90 tons of crushed stone for a 4 inch base pad. Enter shed size, margin and depth for tons and cubic yards.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gravel-calculator-six.vercel.app/shed-base-gravel-calculator.html">
+<meta property="og:image" content="https://gravel-calculator-six.vercel.app/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/favicon-180.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-20QP3JBXR3"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-20QP3JBXR3');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&display=swap" rel="stylesheet">
+<style>:root{--sand:#f3e9d7;--paper:#fbf6ea;--ink:#38271a;--muted:#7a6350;--terra:#bc5a28;--olive:#67784a;--tan:#d9b380;--brown:#8a5a33;--line:#e2d3b8}
+*{box-sizing:border-box}body{margin:0;background:var(--sand);color:var(--ink);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55}
+h1,h2,.wordmark{font-family:"Zilla Slab",Georgia,serif}a{color:var(--terra)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}header{padding:22px 0 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.wordmark{font-size:26px;font-weight:700}.wordmark span{color:var(--terra)}
+.hero{padding:34px 0 10px}.hero h1{font-size:clamp(32px,5vw,50px);line-height:1.08;margin:0 0 14px;max-width:800px}
+.hero p{font-size:18px;color:#5d4836;max-width:700px;margin:0}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:0 14px 34px rgba(56,39,26,.14);padding:26px;margin-top:30px}
+label{display:block;font-weight:600;font-size:14px;margin:14px 0 6px}label:first-child{margin-top:0}
+input{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:9px;font:inherit;background:#fff;color:var(--ink)}
+input:focus{outline:2px solid var(--terra);border-color:var(--terra)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}@media(max-width:820px){.grid{grid-template-columns:1fr}}
+.hint{font-size:13px;color:var(--muted);margin-top:5px}
+.result{background:var(--ink);color:var(--sand);border-radius:12px;padding:22px}
+.result .big{font-family:"Zilla Slab",serif;font-size:44px;font-weight:700;line-height:1.05}
+.result .big small{font-size:20px;color:var(--tan)}
+.result dl{display:grid;grid-template-columns:1fr auto;gap:7px 16px;margin:18px 0 0;font-size:15px}
+.result dt{color:#cbb694}.result dd{margin:0;font-weight:700;text-align:right}
+section{padding:40px 0 6px}table{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid var(--line)}
+th,td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line);font-size:15px}th{background:#efe2c8;font-family:"Zilla Slab",serif}
+footer{padding:44px 0 34px;color:var(--muted);font-size:14px}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Shed Base Gravel Calculator","url":"https://gravel-calculator-six.vercel.app/shed-base-gravel-calculator.html","applicationCategory":"UtilityApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Work out tons and cubic yards of crushed stone for a shed base pad from shed size, margin each side and depth."}</script>
+</head>
+<body>
+<div class="wrap">
+<header><a class="brand" href="/"><span class="wordmark">Gravel<span>Calculator</span></span></a></header>
+<div class="hero">
+<h1>How much gravel for a shed base?</h1>
+<p>A <strong>10 × 12 ft shed</strong> on a pad extending <strong>1 ft beyond the shed on every side, 4 inches deep</strong>, takes about <strong>2.07 cubic yards — roughly 2.90 tons</strong> of crushed stone. Enter your shed size below; a compacted 4-inch crushed-stone pad is the common starting point, and angular stone locks together far better than round pea gravel.</p>
+</div>
+<div class="card"><div class="grid">
+<div>
+<label for="length">Shed length (feet)</label>
+<input id="length" type="number" min="0" step="0.5" value="10">
+<label for="width">Shed width (feet)</label>
+<input id="width" type="number" min="0" step="0.5" value="12">
+<label for="margin">Extra pad margin on each side (feet)</label>
+<input id="margin" type="number" min="0" step="0.5" value="1">
+<div class="hint">1 ft each side keeps rain drip and mowing clear of the shed walls; the pad below is shed size plus twice this margin.</div>
+<label for="depth">Base depth (inches)</label>
+<input id="depth" type="number" min="0" step="0.5" value="4">
+<div class="hint">4 inches of compacted crushed stone suits most garden sheds; go deeper on soft or sloping ground, and follow the shed maker's base instructions where they give one.</div>
+<label for="density">Weight of your crushed stone (tons per cubic yard)</label>
+<input id="density" type="number" min="0" step="0.05" value="1.4">
+<div class="hint">Crushed stone typically runs about 1.35–1.45 tons per cubic yard depending on stone and moisture. Use your supplier's figure if they quote one.</div>
+</div>
+<div class="result" aria-live="polite">
+<div class="big"><span id="tons">2.90</span> <small>US tons of crushed stone</small></div>
+<dl>
+<dt>Pad size</dt><dd><span id="pad">12 × 14 ft (168 sq ft)</span></dd>
+<dt>Volume</dt><dd><span id="yards">2.07</span> cubic yards</dd>
+<dt>Same volume in 0.5 cu ft bags</dt><dd><span id="bags">112</span> bags</dd>
+<dt>Order quantity with 10% extra</dt><dd><span id="tons10">3.19</span> tons</dd>
+<dt>Coverage of 1 ton at this depth</dt><dd><span id="cover">58</span> sq ft</dd>
+</dl>
+</div>
+</div></div>
+<section>
+<h2>Shed base chart: common shed sizes at 4 inches deep</h2>
+<p>Pad extends 1 ft beyond the shed on every side, at 1.4 tons per cubic yard, before any extra allowance:</p>
+<table>
+<tr><th>Shed size</th><th>Pad size</th><th>Cubic yards</th><th>Tons</th></tr>
+<tr><td>8 × 10 ft</td><td>10 × 12 ft</td><td>1.48</td><td>2.07</td></tr>
+<tr><td>10 × 12 ft</td><td>12 × 14 ft</td><td>2.07</td><td>2.90</td></tr>
+<tr><td>10 × 16 ft</td><td>12 × 18 ft</td><td>2.67</td><td>3.73</td></tr>
+<tr><td>12 × 16 ft</td><td>14 × 18 ft</td><td>3.11</td><td>4.36</td></tr>
+</table>
+</section>
+<section>
+<h2>How the number is worked out</h2>
+<p>Pad length and width are the shed size plus twice the margin; volume = pad length × pad width × depth, converted at 27 cubic feet per cubic yard, then multiplied by the stone's tons-per-yard. For the default shed: 12 × 14 × (4/12) = 56 cu ft = 2.07 cubic yards ≈ 2.90 tons at 1.4 tons per yard, which is 112 half-cubic-foot bags — bulk delivery wins easily at this size. Compact in layers and level the pad before the shed goes on; a base that settles unevenly racks doors and floors. For other materials and areas, use the <a href="/">gravel calculator</a>; for a decorative surface, see the <a href="/pea-gravel-calculator.html">pea gravel calculator</a>.</p>
+</section>
+<footer>
+<p>Guides: <a href="/">Gravel Calculator</a> · <a href="/driveway-gravel-calculator.html">Driveway Gravel Calculator</a> · <a href="/gravel-coverage-calculator.html">Gravel Coverage Calculator</a> · <a href="/french-drain-gravel-calculator.html">French Drain Gravel Calculator</a> · <a href="/gravel-tonnage-chart.html">Gravel Tonnage Chart</a> · <a href="/gravel-calculator-cubic-yards.html">Gravel Calculator in Cubic Yards</a> · <a href="/how-many-tons-of-gravel-do-i-need.html">How Many Tons of Gravel Do I Need?</a> · <a href="/pea-gravel-calculator.html">Pea Gravel Calculator</a></p>
+<p>Planning estimate only. Stone weight varies by quarry, stone size and moisture — confirm the tons-per-yard figure with your supplier before ordering.</p>
+</footer>
+</div>
+<script>
+function calc(){
+  var length=parseFloat(document.getElementById('length').value)||0;
+  var width=parseFloat(document.getElementById('width').value)||0;
+  var depth=(parseFloat(document.getElementById('depth').value)||0)/12;
+  var density=parseFloat(document.getElementById('density').value)||0;
+  var margin=parseFloat(document.getElementById('margin').value)||0;
+  var padL=length+2*margin, padW=width+2*margin;
+  var cuft=padL*padW*depth;
+  var yards=cuft/27;
+  var tons=yards*density;
+  document.getElementById('pad').textContent=padL+' × '+padW+' ft ('+Math.round(padL*padW)+' sq ft)';
+  document.getElementById('tons').textContent=tons.toFixed(2);
+  document.getElementById('yards').textContent=yards.toFixed(2);
+  document.getElementById('bags').textContent=Math.ceil(cuft/0.5).toLocaleString('en-US');
+  document.getElementById('tons10').textContent=(tons*1.1).toFixed(2);
+  document.getElementById('cover').textContent=(depth>0&&density>0?Math.round(27/density/depth):0).toLocaleString('en-US');
+}
+['length','width','margin','depth','density'].forEach(function(id){document.getElementById(id).addEventListener('input',calc);});
+calc();
+</script>
+</body>
+</html>
