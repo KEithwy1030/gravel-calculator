@@ -19,6 +19,8 @@
 
 - [Patio Gravel Calculator](https://gravel-calculator-six.vercel.app/patio-gravel-calculator.html): Tons, cubic yards and bags of gravel for a patio (12 x 16 ft at 3 inches is about 1.78 cubic yards / 2.49 tons at 1.4 tons per cubic yard).
 
+- [Gravel Path Calculator](https://gravel-calculator-six.vercel.app/gravel-path-calculator.html): Tons, cubic yards and bags of gravel for a garden path or walkway (30 ft x 3 ft at 3 inches is about 0.83 cubic yards / 1.17 tons at 1.4 tons per cubic yard).
+
 ## Notes
 
 - Densities used are typical values (crushed stone about 1.35 short tons per cubic yard); real loads vary with moisture and compaction, and supplier figures take precedence.
