@@ -21,6 +21,8 @@
 
 - [Gravel Path Calculator](https://gravel-calculator-six.vercel.app/gravel-path-calculator.html): Tons, cubic yards and bags of gravel for a garden path or walkway (30 ft x 3 ft at 3 inches is about 0.83 cubic yards / 1.17 tons at 1.4 tons per cubic yard).
 
+- [Decomposed Granite Calculator](https://gravel-calculator-six.vercel.app/decomposed-granite-calculator.html): Tons, cubic yards and bags of decomposed granite for a path or patio (20 x 4 ft at 3 inches finished depth is about 0.74 cubic yards / 0.99 tons at 1.33 tons per cubic yard, plus 15% for compaction).
+
 ## Notes
 
 - Densities used are typical values (crushed stone about 1.35 short tons per cubic yard); real loads vary with moisture and compaction, and supplier figures take precedence.
