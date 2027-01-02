@@ -27,3 +27,4 @@
 
 - Densities used are typical values (crushed stone about 1.35 short tons per cubic yard); real loads vary with moisture and compaction, and supplier figures take precedence.
 - Common depths: paths 2-3 inches, patios 3-4 inches, new driveways 4-6 inches.
+- [Gravel Parking Pad Calculator](https://gravel-calculator-six.vercel.app/gravel-parking-pad-calculator.html): tons and cubic yards for a one- or two-car gravel parking pad by length, width and depth.
