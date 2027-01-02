@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gravel Parking Pad Calculator — Tons &amp; Cubic Yards</title>
+<meta name="description" content="How much gravel for a parking pad? A 10 x 20 ft pad at 6 inches deep takes about 3.70 cubic yards, roughly 5.19 tons. Free gravel parking pad calculator.">
+<link rel="canonical" href="https://gravel-calculator-six.vercel.app/gravel-parking-pad-calculator.html">
+<meta property="og:title" content="Gravel Parking Pad Calculator — Tons &amp; Cubic Yards">
+<meta property="og:description" content="A 10 x 20 ft gravel parking pad at 6 inches needs about 5.19 tons. Enter length, width and depth for tons, cubic yards and bags.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gravel-calculator-six.vercel.app/gravel-parking-pad-calculator.html">
+<meta property="og:image" content="https://gravel-calculator-six.vercel.app/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/favicon-180.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-20QP3JBXR3"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-20QP3JBXR3');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&display=swap" rel="stylesheet">
+<style>:root{--sand:#f3e9d7;--paper:#fbf6ea;--ink:#38271a;--muted:#7a6350;--terra:#bc5a28;--olive:#67784a;--tan:#d9b380;--brown:#8a5a33;--line:#e2d3b8}
+*{box-sizing:border-box}body{margin:0;background:var(--sand);color:var(--ink);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55}
+h1,h2,.wordmark{font-family:"Zilla Slab",Georgia,serif}a{color:var(--terra)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}header{padding:22px 0 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.wordmark{font-size:26px;font-weight:700}.wordmark span{color:var(--terra)}
+.hero{padding:34px 0 10px}.hero h1{font-size:clamp(32px,5vw,50px);line-height:1.08;margin:0 0 14px;max-width:800px}
+.hero p{font-size:18px;color:#5d4836;max-width:700px;margin:0}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:0 14px 34px rgba(56,39,26,.14);padding:26px;margin-top:30px}
+label{display:block;font-weight:600;font-size:14px;margin:14px 0 6px}label:first-child{margin-top:0}
+input{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:9px;font:inherit;background:#fff;color:var(--ink)}
+input:focus{outline:2px solid var(--terra);border-color:var(--terra)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}@media(max-width:820px){.grid{grid-template-columns:1fr}}
+.hint{font-size:13px;color:var(--muted);margin-top:5px}
+.result{background:var(--ink);color:var(--sand);border-radius:12px;padding:22px}
+.result .big{font-family:"Zilla Slab",serif;font-size:44px;font-weight:700;line-height:1.05}
+.result .big small{font-size:20px;color:var(--tan)}
+.result dl{display:grid;grid-template-columns:1fr auto;gap:7px 16px;margin:18px 0 0;font-size:15px}
+.result dt{color:#cbb694}.result dd{margin:0;font-weight:700;text-align:right}
+section{padding:40px 0 6px}table{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid var(--line)}
+th,td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line);font-size:15px}th{background:#efe2c8;font-family:"Zilla Slab",serif}
+footer{padding:44px 0 34px;color:var(--muted);font-size:14px}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Gravel Parking Pad Calculator","url":"https://gravel-calculator-six.vercel.app/gravel-parking-pad-calculator.html","applicationCategory":"UtilityApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Work out tons, cubic yards and bags of gravel for a parking pad from length, width and depth."}</script>
+</head>
+<body>
+<div class="wrap">
+<header><a class="brand" href="/"><span class="wordmark">Gravel<span>Calculator</span></span></a></header>
+<div class="hero">
+<h1>How much gravel does a parking pad take?</h1>
+<p>A <strong>one-car pad, 10 ft wide by 20 ft long, 6 inches deep</strong>, takes about <strong>3.70 cubic yards — roughly 5.19 tons</strong> of crushed stone, or 200 half-cubic-foot bags. A pad that carries a vehicle needs angular crushed stone compacted in layers, not round pea gravel, and the order quantity below adds 10% for compaction and settling.</p>
+</div>
+<div class="card"><div class="grid">
+<div>
+<label for="length">Length (feet)</label>
+<input id="length" type="number" min="0" step="0.5" value="20">
+<label for="width">Width (feet)</label>
+<input id="width" type="number" min="0" step="0.5" value="10">
+<label for="depth">Depth (inches)</label>
+<input id="depth" type="number" min="0" step="0.5" value="6">
+<div class="hint">4 inches for a light top-up over a firm base, 6 inches for a new pad on soil. Compact in 2–3 inch layers; a single loose 6-inch lift ruts under tyres.</div>
+<label for="density">Weight of your gravel (tons per cubic yard)</label>
+<input id="density" type="number" min="0" step="0.01" value="1.40">
+<div class="hint">Crushed stone typically runs about 1.35–1.45 tons per cubic yard depending on quarry and moisture. Use your supplier's figure if they quote one.</div>
+</div>
+<div class="result" aria-live="polite">
+<div class="big"><span id="tons">5.19</span> <small>US tons of gravel</small></div>
+<dl>
+<dt>Area</dt><dd><span id="area">200</span> sq ft</dd>
+<dt>Volume</dt><dd><span id="yards">3.70</span> cubic yards</dd>
+<dt>Same volume in 0.5 cu ft bags</dt><dd><span id="bags">200</span> bags</dd>
+<dt>Order quantity with 10% extra</dt><dd><span id="tons15">5.70</span> tons</dd>
+<dt>Coverage of 1 ton at this depth</dt><dd><span id="cover">39</span> sq ft</dd>
+</dl>
+</div>
+</div></div>
+<section>
+<h2>Gravel parking pad chart: common sizes at 6 inches deep</h2>
+<p>At 1.40 tons per cubic yard, before the 10% compaction and settling extra:</p>
+<table>
+<tr><th>Pad size</th><th>Area</th><th>Cubic yards</th><th>Tons</th></tr>
+<tr><td>10 x 20 ft (one car)</td><td>200 sq ft</td><td>3.70</td><td>5.19</td></tr>
+<tr><td>12 x 20 ft (one car, room to open doors)</td><td>240 sq ft</td><td>4.44</td><td>6.22</td></tr>
+<tr><td>20 x 20 ft (two cars)</td><td>400 sq ft</td><td>7.41</td><td>10.37</td></tr>
+<tr><td>24 x 24 ft (two cars plus turning room)</td><td>576 sq ft</td><td>10.67</td><td>14.93</td></tr>
+</table>
+</section>
+<section>
+<h2>How the number is worked out</h2>
+<p>Volume = length × width × depth, converted at 27 cubic feet per cubic yard, then multiplied by the material's tons-per-yard. For the default pad: 20 × 10 × (6/12) = 100 cu ft = 3.70 cubic yards ≈ 5.19 tons at 1.40 tons per yard. Order about 10% extra — 5.70 tons here — because the stone packs down under compaction and the first weeks of traffic. Use angular crushed stone (such as 3/4-inch minus) that locks together; round pea gravel shifts under tyres and migrates off the pad. For a full driveway run instead of a pad, see the <a href="/driveway-gravel-calculator.html">driveway gravel calculator</a>; for a shed pad, the <a href="/shed-base-gravel-calculator.html">shed base gravel calculator</a>; for other materials, use the <a href="/">gravel calculator</a>.</p>
+</section>
+<footer>
+<p>Guides: <a href="/">Gravel Calculator</a> · <a href="/driveway-gravel-calculator.html">Driveway Gravel Calculator</a> · <a href="/gravel-coverage-calculator.html">Gravel Coverage Calculator</a> · <a href="/french-drain-gravel-calculator.html">French Drain Gravel Calculator</a> · <a href="/gravel-tonnage-chart.html">Gravel Tonnage Chart</a> · <a href="/gravel-calculator-cubic-yards.html">Gravel Calculator in Cubic Yards</a> · <a href="/how-many-tons-of-gravel-do-i-need.html">How Many Tons of Gravel Do I Need?</a> · <a href="/pea-gravel-calculator.html">Pea Gravel Calculator</a> · <a href="/shed-base-gravel-calculator.html">Shed Base Gravel Calculator</a> · <a href="/patio-gravel-calculator.html">Patio Gravel Calculator</a> · <a href="/gravel-path-calculator.html">Gravel Path Calculator</a> · <a href="/decomposed-granite-calculator.html">Decomposed Granite Calculator</a></p>
+<p>Planning estimate only. Material weight varies by quarry and moisture — confirm the tons-per-yard figure with your supplier before ordering.</p>
+</footer>
+</div>
+<script>
+function calc(){
+  var length=parseFloat(document.getElementById('length').value)||0;
+  var width=parseFloat(document.getElementById('width').value)||0;
+  var depth=(parseFloat(document.getElementById('depth').value)||0)/12;
+  var density=parseFloat(document.getElementById('density').value)||0;
+  var cuft=length*width*depth;
+  var yards=cuft/27;
+  var tons=yards*density;
+  document.getElementById('area').textContent=Math.round(length*width).toLocaleString('en-US');
+  document.getElementById('tons').textContent=tons.toFixed(2);
+  document.getElementById('yards').textContent=yards.toFixed(2);
+  document.getElementById('bags').textContent=Math.ceil(cuft/0.5).toLocaleString('en-US');
+  document.getElementById('tons15').textContent=(tons*1.10).toFixed(2);
+  document.getElementById('cover').textContent=(depth>0&&density>0?Math.round(27/density/depth):0).toLocaleString('en-US');
+}
+['length','width','depth','density'].forEach(function(id){document.getElementById(id).addEventListener('input',calc);});
+calc();
+</script>
+</body>
+</html>
